@@ -1,0 +1,19 @@
+{
+	"shortClientName": "Dimasik",
+	"clientName": "DIMASIK",
+	"version": "1.16.5",
+	"supportEmail": "support@sk3dcoin.art",
+	"url": "dimasclient.fun",
+	"ajaxUrl": "/ajax/",
+	"funpayLink": "https://funpay.com/users/15915183/",
+	"clientColor": "#b3ffc7",
+	"socials": {
+		"discord": "https://discord.gg/dimasikclient",
+		"telegram": "https://t.me/dimasikdlc"
+	},
+	"media": {
+		"first": "https://www.youtube.com/embed/LsF6GYEHx1I?si=IFRCxX32_8xlJYTQ",
+		"two": "https://www.youtube.com/embed/8v8nFWp-CsU?si=GONHbzfjxmMvfpxQ",
+		"three": "https://www.youtube.com/embed/oWXd59Kutk8?si=MAP0AwdECXubqWPo"
+	}
+}
