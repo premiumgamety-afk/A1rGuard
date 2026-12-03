@@ -1,0 +1,12 @@
+{
+  "ready": true,
+  "response": {
+    "auth": false,
+    "theme": "night",
+    "ip_data": {
+      "country": "Netherlands",
+      "city": "Wilderbloom",
+      "timezone": "Europe/Amsterdam"
+    }
+  }
+}
