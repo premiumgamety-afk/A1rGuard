@@ -1,0 +1,6 @@
+[
+  {"id":1,"type":"standard","displaySection":"standard","recommended":false,"name":"30 Days","price":499,"time":30,"gameVersions":["26.2"]},
+  {"id":2,"type":"standard","displaySection":"standard","recommended":false,"name":"365 Days","price":649,"time":365,"gameVersions":["26.2"]},
+  {"id":3,"type":"standard","displaySection":"standard","recommended":true,"name":"Lifetime","price":799,"time":999,"gameVersions":["26.2"]},
+  {"id":4,"type":"standard","displaySection":"additions","recommended":false,"name":"HWID Reset","price":299}
+]
